@@ -118,18 +118,18 @@ flowchart TD
 
 ## 📊 GitHub telemetry
 
-<!-- Replace every YOUR_USERNAME below with your GitHub username, then remove this comment. External widgets may be temporarily unavailable. -->
+<!-- Replace every rishabhbhasintopic below with your GitHub username, then remove this comment. External widgets may be temporarily unavailable. -->
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub statistics" />
-<img width="48%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=rishabhbhasintopic&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub statistics" />
+<img width="48%" src="https://streak-stats.demolab.com?user=rishabhbhasintopic&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak" />
 
-<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rishabhbhasintopic&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
 
-[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0d1117&color=7dd3fc&line=38bdf8&point=ffffff&area=true&hide_border=true)](https://github.com/YOUR_USERNAME)
+[![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=rishabhbhasintopic&bg_color=0d1117&color=7dd3fc&line=38bdf8&point=ffffff&area=true&hide_border=true)](https://github.com/rishabhbhasintopic)
 
-![Profile views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=0891b2&style=for-the-badge&label=PROFILE+VIEWS)
+![Profile views](https://komarev.com/ghpvc/?username=rishabhbhasintopic&color=0891b2&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
 
